@@ -1,0 +1,4 @@
+mountpoints:
+  /:
+    url: https://da.live/#/alexromaja/aem-boilertem
+    type: markup
